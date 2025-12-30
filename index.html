@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <title>Мастерская Деда Мороза</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="logo">
+    <img src="images/logo.svg" alt="логотип">
+  </div>
+  <nav class="menu">
+    <a href="#about">о нас</a>
+    <a href="#catalog">каталог</a>
+    <a href="#contacts">контакты</a>
+  </nav>
+</header>
+
+
+<section class="cover">
+  <div class="cover-inner">
+    <div class="cover-left">
+      <h1>Мастерская Деда Мороза</h1>
+      <p>Фабрика новогодних игрушек и праздничного настроения</p>
+      <a href="#catalog" class="btn">написать письмо</a>
+    </div>
+    <div class="cover-right">
+      <img src="images/horse.png" alt="Ёлочная игрушка">
+    </div>
+  </div>
+</section>
+
+
+<section id="about" class="about">
+  <h2>За волшебством стоит философия</h2>
+  <div class="content">
+    <div class="about-left">
+      <img src="images/about.png" alt="Мастерская">
+    </div>
+    <div class="about-right">
+      <p>Мы верим, что волшебство — это не магия, а внимание к деталям, качество материалов и уважение 
+        к труду. Наша философия проста: создавать не просто украшения, а эмоции 
+        и воспоминания...</p>
+    </div>
+  </div>
+  
+</section>
+
+
+<section class="pros">
+  <h2>Наши преимущества</h2>
+  <div class="points">
+    <div class="text">
+      <p><span>1</span>Ручная роспись</p>
+      <p><span>2</span>Экологичные материалы</p>
+      <p><span>3</span>Индивидуальный заказ</p>
+    </div>
+  </div>
+  </div>
+  <img src="images/plus.png" alt="Упаковка">
+</section>
+
+
+<section id="catalog" class="catalog">
+  <h2>Каталог</h2>
+  <div class="cards">
+    <div class="card">
+      <img src="images/card1.png" alt="">
+      <button class="btn2">заказать</button>
+    </div>
+    <div class="card">
+      <img src="images/card2.png" alt="">
+      <button class="btn2">заказать</button>
+    </div>
+    <div class="card">
+      <img src="images/card3.png" alt="">
+      <button class="btn2">заказать</button>
+    </div>
+  </div>
+</section>
+
+
+<section class="steps">
+  <div class="steps-inner">
+    <div class="steps-left">
+      <h2>Как мы работаем</h2>
+      <p><span>1</span>Выбор эскиза</p>
+      <p><span>2</span>Изготовление</p>
+      <p><span>3</span>Доставка</p>
+    </div>
+    <div class="steps-right">
+      <img src="images/bread.png" alt="Доставка">
+    </div>
+  </div>
+</section>
+
+
+<section class="letter">
+  <div class="bg"><h2>напиши письмо <span>ДЕДУ МОРОЗУ!</span></h2></div>
+  <form id="letterForm" novalidate>
+  <div class="form-row">
+    <label>Как тебя зовут?</label>
+    <input type="text" name="name" required minlength="2" placeholder="Семен Сидоров">
+  </div>
+
+  <div class="form-row">
+    <label>Из какого ты города?</label>
+    <input type="text" name="city" required placeholder="Великий Устюг">
+  </div>
+
+  <div class="form-row">
+    <label>Напиши почту, куда можно будет прислать ответ</label>
+    <input type="email" name="email" required placeholder="dedmorozkrasnynos@yandex.ru">
+  </div>
+
+  <div class="form-row">
+    <label>Опиши свое самое заветное желание, не забудь написать про понравившеюся игрушку</label>
+    <textarea name="wish" rows="5" minlength="20" required placeholder="Можно много строк...."></textarea>
+  </div>
+
+  <div class="form-row">
+    <div class="check-box" id="checkBox">
+      <input type="checkbox" id="agree" required>
+      <label for="agree">Я согласен, чтобы моё письмо прочитал Дед Мороз</label>
+    </div>
+  </div>
+
+  <button class="btn3" type="submit">Отправить</button>
+</form>
+</section>
+
+
+<section class="subscribe">
+  <div class="bg2"><h2>подпишись <span>на волшебную рассылку</span></h2></div>
+  <form id="subForm">
+    <div class="form-row">
+      <label>Как тебя зовут?</label>
+      <input type="text" name="name" required minlength="3"
+            pattern="[\p{L}]+\s[\p{L}]+" title="Имя и фамилия через пробел (2 слова)"
+            placeholder="Семен Сидоров">
+    </div>
+    <div class="form-row">
+      <label>Напиши почту</label>
+      <input type="email" name="email" required
+            placeholder="dedmorozkrasnynos@yandex.ru">
+    </div>
+
+    <div class="form-row">
+      <label>Когда у тебя день рождения?</label>
+      <input type="date" name="birthday" required max="">
+    </div>
+
+    <div class="form-row">
+      <label>Какие темы тебя интересуют?</label>
+      <div class="radio-group">
+        <label><input type="radio" name="topics" value="master" required> Мастер-классы</label>
+        <label><input type="radio" name="topics" value="stories"> Истории об игрушках</label>
+        <label><input type="radio" name="topics" value="tale"> Сказка на ночь</label>
+      </div>
+    </div>
+
+    <div class="form-row">
+    <div class="check-box" id="checkBox">
+      <input type="checkbox" id="agree" required>
+      <label for="agree">Я согласен, чтобы Дед Мороз присылал мне рассылку </label>
+    </div>
+  </div>
+
+    <button class="btn3" type="submit">Отправить</button>
+  </form>
+</section>
+
+<section id="contacts" class="contacts">
+  <h2>Контакты</h2>
+  <p><span>Почта:</span> dedmorozkrasnynos@yandex.ru </p>
+  <p><span>Адрес:</span> Великий Устюг, дом Деда Мороза</p>
+</section>
+
+<footer class="footer">
+  © 2025 Мастерская Деда Мороза
+</footer>
+
+<script src="script/script.js"></script>
+</body>
+</html>
